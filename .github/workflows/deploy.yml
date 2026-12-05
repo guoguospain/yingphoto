@@ -25,6 +25,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Rebuild and validate website bundle
         run: |
           cat payload/chunk00.b64 payload/chunk01.b64 payload/chunk02a.b64 payload/chunk02b.b64 payload/chunk03.b64 payload/chunk04.b64 payload/chunk05.b64 payload/chunk06a.b64 payload/chunk06b.b64 payload/chunk07a.b64 payload/chunk07b.b64 > /tmp/website.b64
