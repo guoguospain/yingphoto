@@ -3,105 +3,100 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Natural, cinematic couple, proposal and family photography in Granada, Spain. YING photo film.">
-  <meta name="theme-color" content="#f8f7f3">
-  <title>YING photo film — Granada photographer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta name="description" content="Natural, cinematic couple, proposal and family photography in Granada, Spain by Ying.">
+  <meta name="theme-color" content="#ffffff">
+  <title>YING photo film — Granada</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="wordmark" href="#home" aria-label="YING photo film home"><span class="wordmark-main">YING</span><span class="wordmark-sub">PHOTO FILM</span></a>
-    <nav class="desktop-nav" aria-label="Main navigation">
-      <a href="#stories" data-i18n="navStories">Stories</a>
-      <a href="#services" data-i18n="navServices">Sessions</a>
-      <a href="#about" data-i18n="navAbout">About</a>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="YING photo film home">
+      <span class="brand-name">YING</span>
+      <span class="brand-sub">PHOTO FILM</span>
+    </a>
+    <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#about" data-i18n="navAbout">About me</a>
+      <a href="#sessions" data-i18n="navSessions">Sessions</a>
       <a href="#contact" data-i18n="navContact">Contact</a>
     </nav>
-    <div class="header-actions">
-      <label class="language-label" for="languageSelect" data-i18n="languageLabel">LANGUAGE</label>
-      <select id="languageSelect" aria-label="Choose language">
-        <option value="en">EN</option><option value="es">ES</option><option value="zh">中文</option>
-      </select>
-      <a class="header-link" href="#contact" data-i18n="navEnquire">Enquire <span>↗</span></a>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
-    </div>
+    <select class="language" id="language" aria-label="Select language">
+      <option value="en">EN</option>
+      <option value="es">ES</option>
+      <option value="zh">中文</option>
+    </select>
   </header>
 
   <main id="home">
     <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow" data-i18n="heroEyebrow">PHOTOGRAPHER · GRANADA, SPAIN</p>
-        <h1><span data-i18n="heroTitle1">The beauty of</span><br><em data-i18n="heroTitle2">being together.</em></h1>
-        <p class="hero-description" data-i18n="heroDescription">Honest, cinematic photographs for couples, proposals and families — made in the beautiful city of Granada.</p>
-        <a class="text-link" href="#stories"><span data-i18n="heroCta">DISCOVER THE STORIES</span><b>↗</b></a>
-        <p class="hero-location">GRANADA <span>·</span> ANDALUCÍA <span>·</span> SPAIN</p>
-      </div>
-      <figure class="hero-photo">
-        <img src="assets/hero-granada-couple.webp" alt="A couple sharing a quiet moment above the Alhambra in Granada at golden hour" width="640" height="480" fetchpriority="high">
-        <figcaption><span data-i18n="heroCaption">A quiet moment above the Alhambra</span><span>GRANADA, SPAIN</span></figcaption>
+      <figure class="hero-image">
+        <img src="assets/hero-granada-couple.webp" alt="A couple looking out over Granada and the Alhambra in the evening light" fetchpriority="high">
       </figure>
-      <span class="hero-side-note">YING PHOTO FILM <i>—</i> 2026</span>
-    </section>
-
-    <section class="intro" id="stories">
-      <p class="eyebrow" data-i18n="introEyebrow">PHOTOGRAPHS THAT FEEL LIKE YOU</p>
-      <h2><span data-i18n="introLine1">Not just how it looked.</span><br><em data-i18n="introLine2">How it felt.</em></h2>
-      <p data-i18n="introText">I create relaxed photo experiences that let you enjoy the moment, while I quietly capture the connection, the laughter and all the little things you will want to remember.</p>
-    </section>
-
-    <section class="approach">
-      <div class="approach-heading">
-        <p class="eyebrow" data-i18n="approachEyebrow">A PERSONAL PHOTO EXPERIENCE</p>
-        <h2><span data-i18n="approachTitle1">Your story,</span><br><em data-i18n="approachTitle2">naturally told.</em></h2>
-      </div>
-      <div class="approach-copy">
-        <p data-i18n="approachText">You don't need to know how to pose. I’ll guide you gently when you need it, and give you space to simply be together. We can wander through Granada’s old streets, find a quiet viewpoint or follow the evening light — the city becomes part of your story.</p>
-        <a class="text-link" href="#services"><span data-i18n="approachCta">FIND YOUR SESSION</span><b>↗</b></a>
-      </div>
-    </section>
-
-    <section class="services" id="services">
-      <div class="section-topline"><p class="eyebrow" data-i18n="servicesEyebrow">WAYS TO REMEMBER</p><p class="section-note" data-i18n="servicesNote">All sessions include 20 carefully edited photographs.</p></div>
-      <div class="service-list">
-        <article class="service-row">
-          <span class="service-index">01</span><div class="service-name"><h3 data-i18n="proposalName">The proposal</h3><p data-i18n="proposalDesc">A discreet capture of the moment, followed by portraits together.</p></div>
-          <div class="service-prices"><span>1 HOUR <b>€100</b></span><span>2 HOURS <b>€180</b></span></div><a class="service-arrow" href="#contact" aria-label="Enquire about proposal photography">↗</a>
-        </article>
-        <article class="service-row">
-          <span class="service-index">02</span><div class="service-name"><h3 data-i18n="coupleName">Couples</h3><p data-i18n="coupleDesc">A relaxed walk and a little story of the two of you in Granada.</p></div>
-          <div class="service-prices"><span>1 HOUR <b>€80</b></span><span>2 HOURS <b>€150</b></span></div><a class="service-arrow" href="#contact" aria-label="Enquire about couple photography">↗</a>
-        </article>
-        <article class="service-row">
-          <span class="service-index">03</span><div class="service-name"><h3 data-i18n="familyName">Families</h3><p data-i18n="familyDesc">Natural photographs with the people who make your world.</p></div>
-          <div class="service-prices"><span>30 MIN <b>€70</b></span><span>1 HOUR <b>€100</b></span><span>2 HOURS <b>€180</b></span></div><a class="service-arrow" href="#contact" aria-label="Enquire about family photography">↗</a>
-        </article>
-        <article class="service-row">
-          <span class="service-index">04</span><div class="service-name"><h3 data-i18n="portraitName">Solo portraits</h3><p data-i18n="portraitDesc">A portrait of you, shaped by the streets and light of Granada.</p></div>
-          <div class="service-prices"><span>1 HOUR <b>€70</b></span><span>2 HOURS <b>€140</b></span></div><a class="service-arrow" href="#contact" aria-label="Enquire about portrait photography">↗</a>
-        </article>
-      </div>
-      <p class="service-footnote" data-i18n="serviceFootnote">30-minute sessions take place at one fixed location. Sessions of one hour or longer can include a thoughtfully planned photo walk through the city.</p>
+      <p class="hero-caption">YING PHOTO FILM <span>·</span> GRANADA, SPAIN</p>
     </section>
 
     <section class="about" id="about">
-      <div class="about-label"><p class="eyebrow" data-i18n="aboutEyebrow">A LITTLE ABOUT ME</p><span class="about-mark">Y.</span></div>
-      <div class="about-content">
-        <h2 data-i18n="aboutTitle">Hola, I'm Ying.</h2>
-        <p data-i18n="aboutP1">I’m a photographer based in Granada. I came here for a new chapter of life, and slowly fell in love with the city's light, its streets and the feeling of everyday life here.</p>
-        <p data-i18n="aboutP2">For me, photography is about people rather than perfect poses. I love the honest moments in between — a glance, a laugh, a hand reaching for another. My approach is natural, warm and quietly cinematic.</p>
-        <p data-i18n="aboutP3">Whether you are visiting Granada for a few days or celebrating something important, I would love to help you keep a piece of it.</p>
-        <p class="signature">Ying</p>
+      <div class="about-heading">
+        <p class="eyebrow" data-i18n="aboutEyebrow">ABOUT ME</p>
+        <h1 data-i18n="aboutTitle">Hi, my name is Ying,</h1>
+      </div>
+      <div class="about-copy">
+        <p data-i18n="aboutP1">I’m a photographer based in Granada, Spain. I photograph couples, proposals and families, creating images that feel natural, personal and full of life.</p>
+        <p data-i18n="aboutP2">I love cinema and the way a single frame can hold a whole story. My photographs are inspired by real connection, beautiful light and the little moments that happen in between. I want your pictures to feel like a memory you can step back into.</p>
+        <p data-i18n="aboutP3">One of the things I enjoy most is working with people who feel a little shy in front of the camera. You don’t need any experience, and you certainly don’t need to know how to pose. I’ll guide you gently, help you feel comfortable, and leave room for you to simply enjoy being together and be yourselves.</p>
+        <p data-i18n="aboutP4">For me, a photo session is also a lovely way to experience Granada. We can wander through the old streets, find a quiet viewpoint or follow the evening light. I’ll help you choose a place and a rhythm that feel right for you, while capturing the moments that unfold naturally.</p>
+        <p data-i18n="aboutP5">My hope is to create photographs that bring you back to this chapter of your life — not only reminding you of how Granada looked, but of the people you were with and how it felt to be here.</p>
+        <p class="signoff"><span data-i18n="signoff">Big hug,</span><br><span class="signature">Ying</span></p>
       </div>
     </section>
 
+    <section class="work" aria-label="Photography">
+      <div class="work-intro">
+        <p class="eyebrow" data-i18n="workEyebrow">PHOTOGRAPHY IN GRANADA</p>
+        <h2 data-i18n="workTitle">Love stories, family moments<br>and portraits to remember.</h2>
+      </div>
+      <div class="work-types">
+        <span data-i18n="typeCouples">Couples</span>
+        <span data-i18n="typeProposals">Proposals</span>
+        <span data-i18n="typeFamilies">Families</span>
+        <span data-i18n="typePortraits">Portraits</span>
+      </div>
+    </section>
+
+    <section class="sessions" id="sessions">
+      <div class="section-title">
+        <p class="eyebrow" data-i18n="sessionsEyebrow">SESSIONS & PRICES</p>
+        <h2 data-i18n="sessionsTitle">A session for your story</h2>
+        <p data-i18n="sessionsIntro">Every session includes 20 carefully edited photographs. For sessions of one hour or longer, I can also plan a relaxed photo walk through Granada.</p>
+      </div>
+      <div class="price-list">
+        <article class="price-row">
+          <div><h3 data-i18n="priceProposal">Proposal</h3><p data-i18n="priceProposalDesc">Quietly capturing the moment, followed by portraits together.</p></div>
+          <div class="price-values"><span>1 HOUR <b>€100</b></span><span>2 HOURS <b>€180</b></span></div>
+        </article>
+        <article class="price-row">
+          <div><h3 data-i18n="priceCouples">Couples</h3><p data-i18n="priceCouplesDesc">A relaxed photo walk and a little story of the two of you in Granada.</p></div>
+          <div class="price-values"><span>1 HOUR <b>€80</b></span><span>2 HOURS <b>€150</b></span></div>
+        </article>
+        <article class="price-row">
+          <div><h3 data-i18n="priceFamily">Family</h3><p data-i18n="priceFamilyDesc">Natural photographs with the people who make your world.</p></div>
+          <div class="price-values"><span>30 MIN <b>€70</b></span><span>1 HOUR <b>€100</b></span><span>2 HOURS <b>€180</b></span></div>
+        </article>
+        <article class="price-row">
+          <div><h3 data-i18n="pricePortrait">Solo portraits</h3><p data-i18n="pricePortraitDesc">A portrait of you, shaped by the streets and light of Granada.</p></div>
+          <div class="price-values"><span>1 HOUR <b>€70</b></span><span>2 HOURS <b>€140</b></span></div>
+        </article>
+      </div>
+      <p class="price-note" data-i18n="priceNote">30-minute sessions take place at one fixed location. For longer sessions, we can explore several places together.</p>
+    </section>
+
     <section class="contact" id="contact">
-      <p class="eyebrow" data-i18n="contactEyebrow">LET'S MAKE SOMETHING TO REMEMBER</p>
-      <h2><span data-i18n="contactTitle1">Your story in Granada</span><br><em data-i18n="contactTitle2">starts here.</em></h2>
-      <p class="contact-intro" data-i18n="contactText">Tell me a little about your plans, the kind of session you have in mind and the date you'll be in Granada.</p>
-      <a class="contact-link" href="https://zoe6643.pixieset.com/contact-form/cf_3sqw56DJhJK1Dwd8zwwJKeXrUDuU/" target="_blank" rel="noreferrer" data-i18n="contactButton">GET IN TOUCH ↗</a>
+      <div class="contact-heading">
+        <p class="eyebrow" data-i18n="contactEyebrow">GET IN TOUCH</p>
+        <h2 data-i18n="contactTitle">Let's make a memory.</h2>
+        <p data-i18n="contactIntro">Let me know when you’ll be in Granada, where you’d like to take your photographs and a little about the session you have in mind. I’ll get back to you as soon as possible.</p>
+      </div>
       <div class="pixieset-form-wrap">
         <div id="pixieset-contact-form"></div>
         <script src="https://zoe6643.pixieset.com/contact-form/cf_3sqw56DJhJK1Dwd8zwwJKeXrUDuU/embed"></script>
@@ -110,10 +105,10 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <a class="wordmark" href="#home"><span class="wordmark-main">YING</span><span class="wordmark-sub">PHOTO FILM</span></a>
-    <p>GRANADA · SPAIN</p>
-    <div class="footer-links"><a href="#stories" data-i18n="navStories">Stories</a><a href="#services" data-i18n="navServices">Sessions</a><a href="#contact" data-i18n="navContact">Contact</a><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></div>
+  <footer class="footer">
+    <a class="brand" href="#home"><span class="brand-name">YING</span><span class="brand-sub">PHOTO FILM</span></a>
+    <span class="footer-place">GRANADA · SPAIN</span>
+    <div class="footer-links"><a href="#about" data-i18n="navAbout">About me</a><a href="#sessions" data-i18n="navSessions">Sessions</a><a href="#contact" data-i18n="navContact">Contact</a><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></div>
     <small>© <span id="year"></span> YING photo film</small>
   </footer>
   <script src="script.js"></script>
