@@ -1,1 +1,1 @@
-Trigger first GitHub Pages deployment.
+Pages auto-enable workflow is ready.
