@@ -23,22 +23,20 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Setup Pages
+      - name: Enable and configure Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Rebuild and validate website bundle
+      - name: Assemble website
         run: |
-          cat payload/chunk00.b64 payload/chunk01.b64 payload/chunk02a.b64 payload/chunk02b.b64 payload/chunk03.b64 payload/chunk04.b64 payload/chunk05.b64 payload/chunk06a.b64 payload/chunk06b.b64 payload/chunk07a.b64 payload/chunk07b.b64 > /tmp/website.b64
-          base64 --decode /tmp/website.b64 > /tmp/website.zip
-          unzip -tq /tmp/website.zip
-          mkdir public
-          unzip -q /tmp/website.zip -d public
+          mkdir -p public/assets
+          cp index.html styles.css script.js public/
+          base64 --decode payload/ying-logo.b64 > public/assets/ying-logo.webp
           test -s public/index.html
           test -s public/styles.css
           test -s public/script.js
           test -s public/assets/ying-logo.webp
-          test -s public/assets/hero-granada-couple.webp
+          file public/assets/ying-logo.webp
       - name: Upload site files
         uses: actions/upload-pages-artifact@v3
         with:
