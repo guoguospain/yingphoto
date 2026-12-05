@@ -31,12 +31,12 @@ jobs:
         run: |
           mkdir -p public/assets
           cp index.html styles.css script.js public/
-          base64 --decode payload/ying-logo.b64 > public/assets/ying-logo.webp
+          cat payload/hero-photo-0*.b64 | base64 --decode > public/assets/hero-granada-couple.webp
           test -s public/index.html
           test -s public/styles.css
           test -s public/script.js
-          test -s public/assets/ying-logo.webp
-          file public/assets/ying-logo.webp
+          test -s public/assets/hero-granada-couple.webp
+          file public/assets/hero-granada-couple.webp
       - name: Upload site files
         uses: actions/upload-pages-artifact@v3
         with:
