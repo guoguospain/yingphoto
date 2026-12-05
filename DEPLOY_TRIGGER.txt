@@ -1,1 +1,1 @@
-Pages auto-enable workflow is ready.
+Trigger workflow after validating bundle.
