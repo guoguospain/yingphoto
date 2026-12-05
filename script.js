@@ -1,68 +1,84 @@
-const translations = {
+const copy = {
   en: {
-    navStories:'Stories',navServices:'Sessions',navAbout:'About',navContact:'Contact',navEnquire:'Enquire',languageLabel:'LANGUAGE',
-    heroEyebrow:'PHOTOGRAPHER · GRANADA, SPAIN',heroTitle1:'The beauty of',heroTitle2:'being together.',heroDescription:'Honest, cinematic photographs for couples, proposals and families — made in the beautiful city of Granada.',heroCta:'DISCOVER THE STORIES',heroCaption:'A quiet moment above the Alhambra',
-    introEyebrow:'PHOTOGRAPHS THAT FEEL LIKE YOU',introLine1:'Not just how it looked.',introLine2:'How it felt.',introText:'I create relaxed photo experiences that let you enjoy the moment, while I quietly capture the connection, the laughter and all the little things you will want to remember.',
-    approachEyebrow:'A PERSONAL PHOTO EXPERIENCE',approachTitle1:'Your story,',approachTitle2:'naturally told.',approachText:'You don\'t need to know how to pose. I’ll guide you gently when you need it, and give you space to simply be together. We can wander through Granada’s old streets, find a quiet viewpoint or follow the evening light — the city becomes part of your story.',approachCta:'FIND YOUR SESSION',
-    servicesEyebrow:'WAYS TO REMEMBER',servicesNote:'All sessions include 20 carefully edited photographs.',proposalName:'The proposal',proposalDesc:'A discreet capture of the moment, followed by portraits together.',coupleName:'Couples',coupleDesc:'A relaxed walk and a little story of the two of you in Granada.',familyName:'Families',familyDesc:'Natural photographs with the people who make your world.',portraitName:'Solo portraits',portraitDesc:'A portrait of you, shaped by the streets and light of Granada.',serviceFootnote:'30-minute sessions take place at one fixed location. Sessions of one hour or longer can include a thoughtfully planned photo walk through the city.',
-    aboutEyebrow:'A LITTLE ABOUT ME',aboutTitle:'Hola, I\'m Ying.',aboutP1:'I’m a photographer based in Granada. I came here for a new chapter of life, and slowly fell in love with the city’s light, its streets and the feeling of everyday life here.',aboutP2:'For me, photography is about people rather than perfect poses. I love the honest moments in between — a glance, a laugh, a hand reaching for another. My approach is natural, warm and quietly cinematic.',aboutP3:'Whether you are visiting Granada for a few days or celebrating something important, I would love to help you keep a piece of it.',
-    contactEyebrow:'LET\'S MAKE SOMETHING TO REMEMBER',contactTitle1:'Your story in Granada',contactTitle2:'starts here.',contactText:'Tell me a little about your plans, the kind of session you have in mind and the date you\'ll be in Granada.',contactButton:'GET IN TOUCH ↗'
+    navHome:'Home',navAbout:'About me',navSessions:'Sessions',navContact:'Contact',
+    aboutEyebrow:'ABOUT ME',aboutTitle:'Hi, my name is Ying,',
+    aboutP1:'I’m a photographer based in Granada, Spain. I photograph couples, proposals and families, creating images that feel natural, personal and full of life.',
+    aboutP2:'I love cinema and the way a single frame can hold a whole story. My photographs are inspired by real connection, beautiful light and the little moments that happen in between. I want your pictures to feel like a memory you can step back into.',
+    aboutP3:'One of the things I enjoy most is working with people who feel a little shy in front of the camera. You don’t need any experience, and you certainly don’t need to know how to pose. I’ll guide you gently, help you feel comfortable, and leave room for you to simply enjoy being together and be yourselves.',
+    aboutP4:'For me, a photo session is also a lovely way to experience Granada. We can wander through the old streets, find a quiet viewpoint or follow the evening light. I’ll help you choose a place and a rhythm that feel right for you, while capturing the moments that unfold naturally.',
+    aboutP5:'My hope is to create photographs that bring you back to this chapter of your life — not only reminding you of how Granada looked, but of the people you were with and how it felt to be here.',
+    signoff:'Big hug,',workEyebrow:'PHOTOGRAPHY IN GRANADA',workTitle:'Love stories, family moments and portraits to remember.',
+    typeCouples:'Couples',typeProposals:'Proposals',typeFamilies:'Families',typePortraits:'Portraits',
+    sessionsEyebrow:'SESSIONS & PRICES',sessionsTitle:'A session for your story',sessionsIntro:'Every session includes 20 carefully edited photographs. For sessions of one hour or longer, I can also plan a relaxed photo walk through Granada.',
+    priceProposal:'Proposal',priceProposalDesc:'Quietly capturing the moment, followed by portraits together.',
+    priceCouples:'Couples',priceCouplesDesc:'A relaxed photo walk and a little story of the two of you in Granada.',
+    priceFamily:'Family',priceFamilyDesc:'Natural photographs with the people who make your world.',
+    pricePortrait:'Solo portraits',pricePortraitDesc:'A portrait of you, shaped by the streets and light of Granada.',
+    priceNote:'30-minute sessions take place at one fixed location. For longer sessions, we can explore several places together.',
+    contactEyebrow:'GET IN TOUCH',contactTitle:'Let’s make a memory.',contactIntro:'Let me know when you’ll be in Granada, where you’d like to take your photographs and a little about the session you have in mind. I’ll get back to you as soon as possible.'
   },
   es: {
-    navStories:'Historias',navServices:'Sesiones',navAbout:'Sobre mí',navContact:'Contacto',navEnquire:'Consultar',languageLabel:'IDIOMA',
-    heroEyebrow:'FOTÓGRAFA · GRANADA, ESPAÑA',heroTitle1:'La belleza de',heroTitle2:'estar juntos.',heroDescription:'Fotografías naturales y cinematográficas de parejas, pedidas de mano y familias, en la preciosa ciudad de Granada.',heroCta:'DESCUBRE LAS HISTORIAS',heroCaption:'Un momento tranquilo sobre la Alhambra',
-    introEyebrow:'FOTOGRAFÍAS QUE HABLAN DE VOSOTROS',introLine1:'No solo cómo se veía.',introLine2:'Cómo se sentía.',introText:'Creo experiencias fotográficas relajadas para que disfrutéis del momento mientras capturo con discreción la conexión, las risas y esos pequeños detalles que querréis recordar.',
-    approachEyebrow:'UNA EXPERIENCIA FOTOGRÁFICA PERSONAL',approachTitle1:'Vuestra historia,',approachTitle2:'contada con naturalidad.',approachText:'No necesitáis saber posar. Os guiaré con delicadeza cuando haga falta y os dejaré espacio para estar juntos. Podemos pasear por las calles antiguas de Granada, encontrar un mirador tranquilo o seguir la luz del atardecer: la ciudad formará parte de vuestra historia.',approachCta:'ELIGE TU SESIÓN',
-    servicesEyebrow:'FORMAS DE RECORDAR',servicesNote:'Todas las sesiones incluyen 20 fotografías cuidadosamente editadas.',proposalName:'Pedida de mano',proposalDesc:'Fotografío discretamente el momento y después hacemos retratos juntos.',coupleName:'Parejas',coupleDesc:'Un paseo relajado y una pequeña historia de los dos en Granada.',familyName:'Familias',familyDesc:'Fotografías naturales con las personas que forman vuestro mundo.',portraitName:'Retratos individuales',portraitDesc:'Un retrato tuyo, acompañado por las calles y la luz de Granada.',serviceFootnote:'Las sesiones de 30 minutos se realizan en una única ubicación. Las sesiones de una hora o más pueden incluir un paseo fotográfico planificado por la ciudad.',
-    aboutEyebrow:'UN POCO SOBRE MÍ',aboutTitle:'Hola, soy Ying.',aboutP1:'Soy fotógrafa y vivo en Granada. Llegué aquí para comenzar una nueva etapa y poco a poco me enamoré de la luz de la ciudad, de sus calles y de su vida cotidiana.',aboutP2:'Para mí, la fotografía trata de las personas, no de las poses perfectas. Me encantan los momentos sinceros: una mirada, una risa, una mano que busca otra. Mi estilo es natural, cálido y discretamente cinematográfico.',aboutP3:'Tanto si visitas Granada unos días como si celebras algo importante, me encantará ayudarte a conservar un pedacito de esta experiencia.',
-    contactEyebrow:'CREEMOS UN RECUERDO ESPECIAL',contactTitle1:'Tu historia en Granada',contactTitle2:'empieza aquí.',contactText:'Cuéntame tus planes, qué tipo de sesión imaginas y en qué fecha estarás en Granada.',contactButton:'CONTACTAR ↗'
+    navHome:'Inicio',navAbout:'Sobre mí',navSessions:'Sesiones',navContact:'Contacto',
+    aboutEyebrow:'SOBRE MÍ',aboutTitle:'Hola, me llamo Ying,',
+    aboutP1:'Soy fotógrafa y vivo en Granada, España. Fotografío parejas, pedidas de mano y familias, creando imágenes naturales, personales y llenas de vida.',
+    aboutP2:'Me encanta el cine y cómo una sola imagen puede guardar una historia entera. Mi fotografía nace de las conexiones reales, de la luz bonita y de esos pequeños momentos que suceden entre una pose y otra. Quiero que tus fotos se sientan como un recuerdo al que puedas volver.',
+    aboutP3:'Una de las cosas que más disfruto es trabajar con personas que sienten un poco de vergüenza delante de la cámara. No necesitas experiencia ni saber posar. Te guiaré con delicadeza, te ayudaré a sentirte cómodo y dejaré espacio para que disfrutéis juntos y seáis vosotros mismos.',
+    aboutP4:'Para mí, una sesión también es una forma preciosa de descubrir Granada. Podemos pasear por las calles antiguas, encontrar un mirador tranquilo o seguir la luz del atardecer. Te ayudaré a elegir un lugar y un ritmo que encajen contigo, mientras capturo los momentos que surjan de forma natural.',
+    aboutP5:'Mi deseo es crear fotografías que te devuelvan a esta etapa de tu vida: que te recuerden no solo cómo era Granada, sino también con quién estabas y cómo te sentías aquí.',
+    signoff:'Un abrazo,',workEyebrow:'FOTOGRAFÍA EN GRANADA',workTitle:'Historias de amor, momentos en familia y retratos para recordar.',
+    typeCouples:'Parejas',typeProposals:'Pedidas de mano',typeFamilies:'Familias',typePortraits:'Retratos',
+    sessionsEyebrow:'SESIONES Y PRECIOS',sessionsTitle:'Una sesión para tu historia',sessionsIntro:'Todas las sesiones incluyen 20 fotografías cuidadosamente editadas. En las sesiones de una hora o más también puedo planificar un paseo fotográfico relajado por Granada.',
+    priceProposal:'Pedida de mano',priceProposalDesc:'Capturo discretamente el momento y después hacemos retratos juntos.',
+    priceCouples:'Parejas',priceCouplesDesc:'Un paseo fotográfico relajado y una pequeña historia de los dos en Granada.',
+    priceFamily:'Familias',priceFamilyDesc:'Fotografías naturales con las personas que forman tu mundo.',
+    pricePortrait:'Retratos individuales',pricePortraitDesc:'Un retrato tuyo, acompañado por las calles y la luz de Granada.',
+    priceNote:'Las sesiones de 30 minutos se realizan en una única ubicación. En las sesiones más largas podemos descubrir varios lugares juntos.',
+    contactEyebrow:'CONTACTO',contactTitle:'Creemos un recuerdo.',contactIntro:'Cuéntame cuándo estarás en Granada, dónde te gustaría hacer las fotografías y qué tipo de sesión tienes en mente. Te responderé lo antes posible.'
   },
   zh: {
-    navStories:'摄影故事',navServices:'拍摄套餐',navAbout:'关于我',navContact:'联系',navEnquire:'预约咨询',languageLabel:'语言',
-    heroEyebrow:'摄影师 · 西班牙格拉纳达',heroTitle1:'记录相爱的',heroTitle2:'每一个瞬间。',heroDescription:'在格拉纳达，为情侣、求婚和家庭拍摄自然、真实、带有电影感的照片。',heroCta:'看看摄影故事',heroCaption:'阿尔罕布拉宫前的一段安静时光',
-    introEyebrow:'让照片保留真实的你们',introLine1:'不只是当时的风景。',introLine2:'更是当时的感受。',introText:'我希望摄影过程轻松自在，让你们享受当下，而我会安静地记录彼此的连接、笑声，以及那些多年以后依然想要记住的小细节。',
-    approachEyebrow:'一段专属的摄影体验',approachTitle1:'自然地，',approachTitle2:'讲述你们的故事。',approachText:'你不需要会摆姿势。我会在需要时轻轻引导，也会给你们空间，让你们自在地相处。我们可以穿过格拉纳达的老街，寻找安静的观景台，或跟随傍晚的光线散步，让这座城市成为你们故事的一部分。',approachCta:'选择拍摄套餐',
-    servicesEyebrow:'值得珍藏的拍摄体验',servicesNote:'所有套餐均包含20张精修照片。',proposalName:'惊喜求婚',proposalDesc:'悄悄记录求婚瞬间，并在之后为你们拍摄庆祝合影。',coupleName:'情侣摄影',coupleDesc:'在格拉纳达轻松散步，记录只属于你们的故事。',familyName:'家庭摄影',familyDesc:'和生命中重要的人一起，留下自然的家庭照片。',portraitName:'个人写真',portraitDesc:'在格拉纳达的街道与光影中，拍摄属于你的肖像。',serviceFootnote:'30分钟拍摄固定在一个地点。1小时及以上的拍摄可以安排一条精心规划的城市摄影路线。',
-    aboutEyebrow:'关于我',aboutTitle:'你好，我是 Ying。',aboutP1:'我是一名生活在格拉纳达的摄影师。来到这里开启人生的新篇章后，我慢慢爱上了这座城市的光线、街道，以及日常生活中细微的美好。',aboutP2:'对我来说，摄影的核心是人，而不是完美的姿势。我喜欢那些真实发生的瞬间：一个眼神、一阵笑声、一只伸向另一只的手。我的风格自然、温暖，也带有一点克制的电影感。',aboutP3:'无论你是来格拉纳达旅行几天，还是庆祝生命中重要的时刻，我都希望帮你留住这段经历中的一小部分。',
-    contactEyebrow:'一起创造值得珍藏的回忆',contactTitle1:'你的格拉纳达故事',contactTitle2:'从这里开始。',contactText:'告诉我你的旅行计划、想拍摄的内容，以及你将在格拉纳达的日期。',contactButton:'联系我 ↗'
+    navHome:'首页',navAbout:'关于我',navSessions:'拍摄套餐',navContact:'联系',
+    aboutEyebrow:'关于我',aboutTitle:'你好，我是 Ying，',
+    aboutP1:'我是一名生活在西班牙格拉纳达的摄影师，主要拍摄情侣、求婚和家庭。我希望照片自然、真实，记录每个人独特的故事。',
+    aboutP2:'我热爱电影，也喜欢一张照片能够讲述完整故事的感觉。我的摄影灵感来自真实的情感、漂亮的光线，以及那些不经意发生的小瞬间。我希望照片能成为一段可以随时重新走进去的回忆。',
+    aboutP3:'我尤其喜欢和那些在镜头前有些害羞的人一起拍摄。你不需要任何拍摄经验，也不需要知道怎么摆姿势。我会温和地引导你，让你放松下来，享受彼此相处的时光，做真实的自己。',
+    aboutP4:'对我而言，拍照也是体验格拉纳达的一种美好方式。我们可以穿过老城区的小巷，找一个安静的观景台，或者跟随傍晚的光线散步。我会帮你选择适合的地点和节奏，同时记录自然发生的瞬间。',
+    aboutP5:'我希望照片能让你重新回到人生中的这一段时光——不仅想起格拉纳达当时的模样，也想起陪伴你的人，以及你在这里感受到的一切。',
+    signoff:'拥抱，',workEyebrow:'格拉纳达摄影',workTitle:'爱情故事、家庭时光，以及值得珍藏的肖像。',
+    typeCouples:'情侣摄影',typeProposals:'求婚摄影',typeFamilies:'家庭摄影',typePortraits:'个人写真',
+    sessionsEyebrow:'拍摄套餐与价格',sessionsTitle:'为你的故事拍摄',sessionsIntro:'所有套餐均包含20张精修照片。1小时及以上的拍摄，我也可以为你规划一条轻松的格拉纳达城市摄影路线。',
+    priceProposal:'求婚摄影',priceProposalDesc:'悄悄记录求婚瞬间，并在之后为你们拍摄合影。',
+    priceCouples:'情侣摄影',priceCouplesDesc:'轻松地在格拉纳达散步，记录只属于你们的故事。',
+    priceFamily:'家庭摄影',priceFamilyDesc:'和生命中重要的人一起，留下自然的家庭照片。',
+    pricePortrait:'个人写真',pricePortraitDesc:'在格拉纳达的街道和光线中，拍摄属于你的肖像。',
+    priceNote:'30分钟拍摄固定在一个地点。较长时间的拍摄可以一起探索多个地点。',
+    contactEyebrow:'联系我',contactTitle:'一起留下美好回忆。',contactIntro:'告诉我你将在什么时候来到格拉纳达、想在哪里拍摄，以及你对这次拍摄的想法。我会尽快回复你。'
   }
 };
 
-const languageSelect = document.getElementById('languageSelect');
-function setLanguage(language) {
-  const selected = translations[language] ? language : 'en';
+const language = document.getElementById('language');
+function setLanguage(lang) {
+  const selected = copy[lang] ? lang : 'en';
   document.documentElement.lang = selected;
   document.querySelectorAll('[data-i18n]').forEach((element) => {
-    const value = translations[selected][element.dataset.i18n];
+    const value = copy[selected][element.dataset.i18n];
     if (typeof value === 'string') element.textContent = value;
   });
-  languageSelect.value = selected;
-  try { localStorage.setItem('ying-language', selected); } catch (_) { /* private browsing */ }
+  language.value = selected;
+  try { localStorage.setItem('ying-language', selected); } catch (_) { /* storage may be unavailable */ }
 }
-let initialLanguage = 'en';
-try { initialLanguage = localStorage.getItem('ying-language') || 'en'; } catch (_) { /* private browsing */ }
-setLanguage(initialLanguage);
-languageSelect.addEventListener('change', (event) => setLanguage(event.target.value));
+let selectedLanguage = 'en';
+try { selectedLanguage = localStorage.getItem('ying-language') || 'en'; } catch (_) { /* storage may be unavailable */ }
+setLanguage(selectedLanguage);
+language.addEventListener('change', (event) => setLanguage(event.target.value));
 
-document.getElementById('year').textContent = new Date().getFullYear();
-const menuToggle = document.getElementById('menuToggle');
-menuToggle.addEventListener('click', () => {
-  let menu = document.querySelector('.mobile-nav');
-  if (!menu) {
-    menu = document.createElement('nav');
-    menu.className = 'mobile-nav';
-    menu.setAttribute('aria-label', 'Mobile navigation');
-    menu.innerHTML = '<a href="#stories">Stories</a><a href="#services">Sessions</a><a href="#about">About</a><a href="#contact">Contact</a>';
-    document.querySelector('.site-header').appendChild(menu);
-  } else {
-    menu.hidden = !menu.hidden;
-  }
-  menuToggle.setAttribute('aria-expanded', String(!menu.hidden));
+document.getElementById('year').textContent = String(new Date().getFullYear());
+const menuButton = document.getElementById('menuButton');
+const nav = document.getElementById('mainNav');
+menuButton.addEventListener('click', () => {
+  const isOpen = nav.classList.toggle('open');
+  menuButton.setAttribute('aria-expanded', String(isOpen));
 });
-document.addEventListener('click', (event) => {
-  if (event.target.closest('.mobile-nav a')) {
-    const menu = document.querySelector('.mobile-nav');
-    if (menu) menu.hidden = true;
-    menuToggle.setAttribute('aria-expanded', 'false');
-  }
-});
+nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  menuButton.setAttribute('aria-expanded', 'false');
+}));
