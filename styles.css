@@ -42,6 +42,10 @@ button,select{font:inherit}
 .price-values{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:12px 27px}
 .price-values span{display:flex;flex-direction:column;gap:4px;color:#888;font-size:8px;letter-spacing:.14em}
 .price-values b{font:400 18px/1.1 var(--font);color:var(--ink);letter-spacing:0}
+.price-values small{font-size:9px;letter-spacing:0;color:var(--muted);text-transform:none}
+.session-includes{margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+.session-includes h3{font:400 15px/1.4 var(--font);margin:0 0 8px}
+.session-includes p{font-size:11px;line-height:1.9;color:var(--muted);margin:0}
 .price-note{max-width:580px;text-align:right;margin:20px 0 0 auto;color:var(--muted);font-size:10px;line-height:1.8}
 .contact{background:var(--soft);padding:100px var(--gutter) 96px}
 .contact-heading{max-width:700px;margin:0 auto;text-align:center}
