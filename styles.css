@@ -103,3 +103,6 @@ button,select{font:inherit}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1300px;margin:48px auto 0}
 .gallery img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover}
 @media(max-width:680px){.gallery{grid-template-columns:repeat(2,1fr);gap:6px;margin-top:32px}}
+.about-heading{position:static}
+.about-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;margin-top:32px}
+@media(max-width:680px){.about-photo{margin-top:24px}}
