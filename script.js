@@ -1,6 +1,6 @@
 const copy = {
   en: {
-    navHome:'Home',navAbout:'About me',navSessions:'Sessions',navContact:'Contact',
+    navHome:'Home',navWork:'Portfolio',navAbout:'About me',navSessions:'Sessions',navContact:'Contact',
     aboutEyebrow:'ABOUT ME',aboutTitle:'Hi, my name is Ying,',
     aboutP1:'I’m a photographer based in Granada, Spain. I photograph couples, proposals, portraits and families, creating images that feel natural, personal and full of life.',
     aboutP2:'I love cinema and the way a single frame can hold a whole story. My photographs are inspired by real connection, beautiful light and the little moments that happen in between. I want your pictures to feel like a memory you can step back into.',
@@ -18,7 +18,7 @@ const copy = {
     contactEyebrow:'GET IN TOUCH',contactTitle:'Let’s make a memory.',contactIntro:'Let me know when you’ll be in Granada, where you’d like to take your photographs and a little about the session you have in mind. I’ll get back to you as soon as possible.'
   },
   es: {
-    navHome:'Inicio',navAbout:'Sobre mí',navSessions:'Sesiones',navContact:'Contacto',
+    navHome:'Inicio',navWork:'Galería',navAbout:'Sobre mí',navSessions:'Sesiones',navContact:'Contacto',
     aboutEyebrow:'SOBRE MÍ',aboutTitle:'Hola, me llamo Ying,',
     aboutP1:'Soy fotógrafa y vivo en Granada, España. Fotografío parejas, pedidas de mano, retratos y familias, creando imágenes naturales, personales y llenas de vida.',
     aboutP2:'Me encanta el cine y cómo una sola imagen puede guardar una historia entera. Mi fotografía nace de las conexiones reales, de la luz bonita y de esos pequeños momentos que suceden entre una pose y otra. Quiero que tus fotos se sientan como un recuerdo al que puedas volver.',
@@ -36,7 +36,7 @@ const copy = {
     contactEyebrow:'CONTACTO',contactTitle:'Creemos un recuerdo.',contactIntro:'Cuéntame cuándo estarás en Granada, dónde te gustaría hacer las fotografías y qué tipo de sesión tienes en mente. Te responderé lo antes posible.'
   },
   zh: {
-    navHome:'首页',navAbout:'关于我',navSessions:'拍摄套餐',navContact:'联系',
+    navHome:'首页',navWork:'作品',navAbout:'关于我',navSessions:'拍摄套餐',navContact:'联系',
     aboutEyebrow:'关于我',aboutTitle:'你好，我是 Ying，',
     aboutP1:'我是一名生活在西班牙格拉纳达的摄影师，主要拍摄情侣、求婚、个人肖像和家庭。我希望照片自然、真实，记录每个人独特的故事。',
     aboutP2:'我热爱电影，也喜欢一张照片能够讲述完整故事的感觉。我的摄影灵感来自真实的情感、漂亮的光线，以及那些不经意发生的小瞬间。我希望照片能成为一段可以随时重新走进去的回忆。',

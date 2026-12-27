@@ -32,6 +32,7 @@ jobs:
         run: |
           mkdir -p public/assets
           cp index.html styles.css script.js public/
+          cp -r images public/
           cat payload/highres-new-0[1-6].b64 > /tmp/hero-image.b64
           head -c -4 payload/highres-new-07.b64 >> /tmp/hero-image.b64
           cat payload/highres-new-08.b64 payload/highres-new-09.b64 >> /tmp/hero-image.b64
