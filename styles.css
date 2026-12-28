@@ -176,3 +176,12 @@ html{scroll-padding-top:0}
 .track img{flex-basis:calc((100% - 40px)/4.4)}
 @media(max-width:850px){.track img{flex-basis:calc((100% - 20px)/2.4)}}
 @media(max-width:680px){.track img{flex-basis:72%}}
+
+/* banner: whole photo, half the screen height */
+.banner{aspect-ratio:16/9;height:auto;width:min(100%,calc(50vh * 16 / 9));max-width:none;margin:0 auto}
+/* contact: landscape + portrait at equal height */
+.touch{grid-template-columns:1.35fr 1fr;gap:4vw}
+.pair{grid-template-columns:2fr 1fr;gap:12px;align-items:start}
+.pair img{width:100%;min-width:0}
+.pair img+img{aspect-ratio:2/3;margin-top:0}
+@media(max-width:850px){.touch{grid-template-columns:1fr;gap:32px}.pair{gap:8px}}
