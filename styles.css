@@ -185,3 +185,13 @@ html{scroll-padding-top:0}
 .pair img{width:100%;min-width:0}
 .pair img+img{aspect-ratio:2/3;margin-top:0}
 @media(max-width:850px){.touch{grid-template-columns:1fr;gap:32px}.pair{gap:8px}}
+/* full-width banner, half the screen, couple centred */
+.banner{width:100%;height:50vh;min-height:260px;max-width:none;aspect-ratio:auto;margin:0}
+.banner img{object-fit:cover;object-position:53% 43%}
+/* contact photos fill the full height of the form column */
+.touch{grid-template-columns:1fr 1fr;gap:5vw;align-items:stretch}
+.pair{display:flex;flex-direction:column;gap:14px;min-width:0}
+.pair img{width:100%;flex:none}
+.pair img+img{flex:1 1 0;min-height:360px;aspect-ratio:auto;object-fit:cover;object-position:50% 52%}
+@media(max-width:850px){.touch{grid-template-columns:1fr}.pair img+img{flex:none;min-height:0;aspect-ratio:4/5}}
+@media(max-width:680px){.banner{height:auto;min-height:0;aspect-ratio:16/9}}
