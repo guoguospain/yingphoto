@@ -9,71 +9,38 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="header">
-    <a class="brand" href="#home" aria-label="YING photo film home">
-      <span class="brand-name">YING</span>
-      <span class="brand-sub">PHOTO FILM</span>
-    </a>
-    <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
-    <nav class="nav" id="mainNav" aria-label="Main navigation">
-      <a href="#home" data-i18n="navHome">Home</a>
-      <a href="#about" data-i18n="navAbout">About me</a>
-      <a href="#work" data-i18n="navWork">Portfolio</a>
-      <a href="#sessions" data-i18n="navSessions">Sessions</a>
-      <a href="#contact" data-i18n="navContact">Contact</a>
-    </nav>
-    <select class="language" id="language" aria-label="Select language">
-      <option value="en">EN</option>
-      <option value="es">ES</option>
-      <option value="zh">中文</option>
-    </select>
+  <figure class="banner" id="home"><img src="assets/hero-granada-couple.webp" alt="A couple looking out over Granada and the Alhambra in the evening light" fetchpriority="high"></figure>
+  <header class="masthead">
+    <a class="home-link" href="#home" data-i18n="navHome">Home</a>
+    <a class="logo" href="#home"><img src="images/logo.webp" alt="YING photo film" width="314" height="138"></a>
+    <select class="language" id="language" aria-label="Select language"><option value="en">EN</option><option value="es">ES</option><option value="zh">中文</option></select>
   </header>
-
-  <main id="home">
-    <section class="hero">
-      <figure class="hero-image">
-        <img src="assets/hero-granada-couple.webp" alt="A couple looking out over Granada and the Alhambra in the evening light" fetchpriority="high">
-      </figure>
-      <p class="hero-caption">YING PHOTO FILM <span>·</span> GRANADA, SPAIN</p>
-    </section>
-
-    <section class="about" id="about">
-      <div class="about-heading">
-        <p class="eyebrow" data-i18n="aboutEyebrow">ABOUT ME</p>
+  <main>
+    <section class="story" id="about">
+      <img class="story-photo" src="images/about-ying.webp" alt="Ying smiling on the beach with her camera">
+      <div class="quote">
         <h1 data-i18n="aboutTitle">Hi, my name is Ying,</h1>
-        <img class="about-photo" src="images/about-ying.webp" alt="Ying smiling on the beach with her camera" width="933" height="1400" loading="lazy">
-      </div>
-      <div class="about-copy">
         <p data-i18n="aboutP1">I’m a photographer based in Granada, Spain. I photograph couples, proposals and families, creating images that feel natural, personal and full of life.</p>
         <p data-i18n="aboutP2">I love cinema and the way a single frame can hold a whole story. My photographs are inspired by real connection, beautiful light and the little moments that happen in between. I want your pictures to feel like a memory you can step back into.</p>
         <p data-i18n="aboutP3">One of the things I enjoy most is working with people who feel a little shy in front of the camera. You don’t need any experience, and you certainly don’t need to know how to pose. I’ll guide you gently, help you feel comfortable, and leave room for you to simply enjoy being together and be yourselves.</p>
         <p data-i18n="aboutP4">For me, a photo session is also a lovely way to experience Granada. We can wander through the old streets, find a quiet viewpoint or follow the evening light. I’ll help you choose a place and a rhythm that feel right for you, while capturing the moments that unfold naturally.</p>
         <p data-i18n="aboutP5">My hope is to create photographs that bring you back to this chapter of your life — not only reminding you of how Granada looked, but of the people you were with and how it felt to be here.</p>
-        <p class="signoff"><span data-i18n="signoff">Big hug,</span><br><span class="signature">Ying</span></p>
+        <p class="signoff"><span data-i18n="signoff">Big hug,</span><br>your Ying</p>
       </div>
-    </section>
-
-    <section class="work" id="work" aria-label="Photography">
-      <div class="work-intro">
-        <p class="eyebrow" data-i18n="workEyebrow">PHOTOGRAPHY IN GRANADA</p>
-        <h2 data-i18n="workTitle">Love stories, family moments<br>and portraits to remember.</h2>
-      </div>
-      <div class="work-types">
-        <span data-i18n="typeCouples">Couples</span>
-        <span data-i18n="typeProposals">Proposals</span>
-        <span data-i18n="typeFamilies">Families</span>
-        <span data-i18n="typePortraits">Portraits</span>
-      </div>
-      <div class="gallery">
+      <a class="pill" href="#contact" data-i18n="contactMe">contact me</a>
+      <div class="strip" id="work">
+        <button type="button" class="arrow prev" aria-label="Previous photos">&#8249;</button>
+        <div class="track">
         <img src="images/couple-alhambra.webp" alt="A couple laughing and kissing below the Alhambra" width="1067" height="1600" loading="lazy">
         <img src="images/portrait-dusk.webp" alt="Portrait at dusk overlooking the Alhambra" width="1066" height="1600" loading="lazy">
         <img src="images/portrait-autumn.webp" alt="Woman walking under yellow autumn leaves in Granada" width="1066" height="1600" loading="lazy">
         <img src="images/couple-viewpoint.webp" alt="A couple looking over Granada from a viewpoint" width="1066" height="1600" loading="lazy">
         <img src="images/couple-rooftop.webp" alt="Black and white portrait of a couple by a tiled roof" width="1066" height="1600" loading="lazy">
         <img src="images/portrait-dog.webp" alt="Woman hugging her dog in golden light" width="1066" height="1600" loading="lazy">
+        </div>
+        <button type="button" class="arrow next" aria-label="Next photos">&#8250;</button>
       </div>
     </section>
-
     <section class="sessions" id="sessions">
       <div class="section-title">
         <p class="eyebrow" data-i18n="sessionsEyebrow">SESSIONS & PRICES</p>
@@ -97,25 +64,22 @@
       <div class="session-includes"><h3 data-i18n="includesTitle">All sessions include:</h3><p data-i18n="includesText">A complete route planned for you · Natural posing guidance · Outfit advice · Private online gallery within 7 days</p></div>
     </section>
 
-    <section class="contact" id="contact">
-      <div class="contact-heading">
-        <p class="eyebrow" data-i18n="contactEyebrow">GET IN TOUCH</p>
-        <h2 data-i18n="contactTitle">Let's make a memory.</h2>
+    <section class="touch" id="contact">
+      <div class="pair"><img src="images/story-umbrella.webp" alt="Woman under a clear umbrella in an autumn street" loading="lazy"><img src="images/story-avenue.webp" alt="Woman on a tree-lined avenue in autumn" loading="lazy"></div>
+      <div class="touch-copy">
+        <h2 data-i18n="touchTitle">Get in touch</h2>
         <p data-i18n="contactIntro">Let me know when you’ll be in Granada, where you’d like to take your photographs and a little about the session you have in mind. I’ll get back to you as soon as possible.</p>
-      </div>
-      <div class="pixieset-form-wrap">
+        <div class="pixieset-form-wrap">
         <div id="pixieset-contact-form"></div>
         <script src="https://zoe6643.pixieset.com/contact-form/cf_3sqw56DJhJK1Dwd8zwwJKeXrUDuU/embed"></script>
         <noscript>Please enable JavaScript to load the contact form.</noscript>
       </div>
+      </div>
     </section>
   </main>
-
-  <footer class="footer">
-    <a class="brand" href="#home"><span class="brand-name">YING</span><span class="brand-sub">PHOTO FILM</span></a>
-    <span class="footer-place">GRANADA · SPAIN</span>
-    <div class="footer-links"><a href="#about" data-i18n="navAbout">About me</a><a href="#sessions" data-i18n="navSessions">Sessions</a><a href="#contact" data-i18n="navContact">Contact</a><a href="https://www.instagram.com/ying.photofilm/" target="_blank" rel="noreferrer">Instagram ↗</a></div>
-    <small>© <span id="year"></span> YING photo film</small>
+  <footer class="foot">
+    <a href="https://www.instagram.com/ying.photofilm/" target="_blank" rel="noreferrer">Instagram</a>
+    <small>© <span id="year"></span> YING photo film · Granada, Spain</small>
   </footer>
   <script src="script.js"></script>
 </body>
