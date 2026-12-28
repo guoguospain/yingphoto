@@ -151,3 +151,6 @@ html{scroll-padding-top:0}
 }
 .track{align-items:flex-start}
 .track img{height:auto}
+.banner img{object-position:52% 40%}
+.masthead{min-height:76px;padding:22px 20px}
+@media(max-width:680px){.masthead{flex-direction:row;min-height:60px;padding:0}.home-link{top:50%;transform:translateY(-50%)}.masthead .language{top:50%;transform:translateY(-50%)}}
