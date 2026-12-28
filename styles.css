@@ -168,3 +168,8 @@ html{scroll-padding-top:0}
 .pill{margin-top:28px}
 .strip{grid-column:1/-1;min-width:0}
 @media(max-width:760px){.story{display:block}.story-photo{margin:0 auto 76px}}
+.touch{align-items:center}
+.pair{grid-template-columns:1fr}
+.pair img{aspect-ratio:4/3;height:auto}
+.pair img+img{margin-top:0}
+.touch h2{margin-top:0}
