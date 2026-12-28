@@ -192,6 +192,6 @@ html{scroll-padding-top:0}
 .touch{grid-template-columns:1fr 1fr;gap:5vw;align-items:stretch}
 .pair{display:flex;flex-direction:column;gap:14px;min-width:0}
 .pair img{width:100%;flex:none}
-.pair img+img{flex:1 1 0;min-height:360px;aspect-ratio:auto;object-fit:cover;object-position:50% 52%}
+.pair img+img{flex:1 1 0;min-height:360px;aspect-ratio:auto;object-fit:cover;object-position:50% 22%}
 @media(max-width:850px){.touch{grid-template-columns:1fr}.pair img+img{flex:none;min-height:0;aspect-ratio:4/5}}
 @media(max-width:680px){.banner{height:auto;min-height:0;aspect-ratio:16/9}}
