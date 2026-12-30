@@ -195,3 +195,12 @@ html{scroll-padding-top:0}
 .pair img+img{flex:1 1 0;min-height:360px;aspect-ratio:auto;object-fit:cover;object-position:50% 22%}
 @media(max-width:850px){.touch{grid-template-columns:1fr}.pair img+img{flex:none;min-height:0;aspect-ratio:4/5}}
 @media(max-width:680px){.banner{height:auto;min-height:0;aspect-ratio:16/9}}
+
+/* client reviews */
+.reviews{max-width:960px;margin:0 auto;padding:80px 24px 24px}
+.reviews h2{font:400 clamp(30px,3vw,40px)/1.2 var(--font);margin:0 0 44px}
+.reviews figure{position:relative;margin:0 0 48px;padding-left:44px}
+.reviews figure::before{content:"\201C";position:absolute;left:0;top:-4px;font:700 46px/1 Georgia,serif}
+.reviews blockquote{margin:0;font:300 16px/1.9 var(--font);letter-spacing:.05em}
+.reviews figcaption{margin-top:18px;margin-left:-44px;font-weight:700;letter-spacing:.18em}
+@media(max-width:680px){.reviews{padding-top:52px}.reviews figure{padding-left:32px}.reviews figcaption{margin-left:-32px}.reviews blockquote{font-size:14px}}

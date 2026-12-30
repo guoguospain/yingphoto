@@ -2,6 +2,10 @@ const copy = {
   en: {
     navHome:'Home',contactMe:'contact me',touchTitle:'Get in touch',navWork:'Portfolio',navAbout:'About me',navSessions:'Sessions',navContact:'Contact',
     aboutEyebrow:'ABOUT ME',aboutTitle:'Hi, my name is Ying,',
+    reviewsTitle:"Reviews",
+    review1:"You turned a moment I was really nervous about into a wonderful experience. I’m so glad I didn’t give you any reference photos and chose to trust you completely! My fiancée loves the pictures too, and the result went far beyond what we expected. We also really appreciated how much you respect your clients’ privacy.",
+    review2:"We were truly amazed by your work! The use of light and the technique are both very professional. We had looked at many other photographers’ work, including professional proposal photographers, but your photos are really outstanding, better than many of them. If we do another shoot, we will definitely choose you again!",
+    review3:"Absolutely amazing! I love these photos. You are a very talented photographer, and your passion for photography really shows. These pictures are the best Christmas present I have ever received!",
     aboutP1:"Born and raised in China, I have always loved beautiful, well-designed things. I got my first camera in middle school. I also love being photographed, so I know how to help you pose naturally.",
     aboutP2:"After three years at TikTok, life brought me to Spain in 2024, where I picked photography back up.",
     aboutP3:"To me Granada is a deeply romantic city. Instead of staying at one viewpoint, we walk a route: from the cathedral quarter into the lanes of the Albaicín, from hidden corner viewpoints to the famous ones. You enjoy the city, and I catch the moments as they happen.",
@@ -19,6 +23,10 @@ const copy = {
   es: {
     navHome:'Inicio',contactMe:'contáctame',touchTitle:'Contacto',navWork:'Galería',navAbout:'Sobre mí',navSessions:'Sesiones',navContact:'Contacto',
     aboutEyebrow:'SOBRE MÍ',aboutTitle:'Hola, me llamo Ying,',
+    reviewsTitle:"Opiniones",
+    review1:"Convertiste un momento que me tenía muy nervioso en una experiencia preciosa. ¡Me alegro mucho de no haberte dado ninguna foto de referencia y de haber confiado plenamente en ti! A mi prometida también le encantan las fotos, y el resultado superó con creces nuestras expectativas. Además, valoramos mucho el respeto que tienes por la privacidad de tus clientes.",
+    review2:"¡Tu trabajo nos ha dejado realmente impresionados! Tanto el manejo de la luz como la técnica son muy profesionales. Habíamos visto el trabajo de muchos otros fotógrafos, incluidos profesionales de pedidas de mano, pero tus fotos son de verdad excelentes, mejores que las de muchos. Si volvemos a hacer una sesión, ¡sin duda te elegiremos otra vez!",
+    review3:"¡Qué maravilla! Me encantan estas fotos. Eres una fotógrafa con muchísimo talento y se nota tu pasión por la fotografía. ¡Estas fotos son el mejor regalo de Navidad que he recibido!",
     aboutP1:"Nací y crecí en China y siempre me han gustado las cosas bonitas y con diseño. Tuve mi primera cámara en secundaria. También me encanta que me fotografíen, así que sé ayudarte a posar con naturalidad.",
     aboutP2:"Después de tres años en TikTok, la vida me trajo a España en 2024, donde retomé la fotografía.",
     aboutP3:"Para mí, Granada es una ciudad muy romántica. En lugar de quedarnos en un solo mirador, recorremos una ruta: desde la zona de la Catedral hasta las callejuelas del Albaicín, desde rincones escondidos hasta los miradores más famosos. Tú disfrutas de la ciudad y yo capto los momentos según surgen.",
@@ -36,6 +44,10 @@ const copy = {
   zh: {
     navHome:'首页',contactMe:'联系我',touchTitle:'联系我',navWork:'作品',navAbout:'关于我',navSessions:'拍摄套餐',navContact:'联系',
     aboutEyebrow:'关于我',aboutTitle:'你好，我是 Ying，',
+    reviewsTitle:"客人评价",
+    review1:"你把一个原本令我非常紧张的时刻，变成了一段美好的经历。我很庆幸当时没有给你任何参考照片，而是选择完全信任你！我的未婚妻也非常喜欢这些照片，最终效果远远超出了我们的预期。我们也特别欣赏你对客户隐私的尊重。",
+    review2:"我们真的被你的作品惊艳到了！无论是光线运用还是摄影技术，都非常专业。我们看过很多其他摄影师的作品，包括专业的求婚摄影师，但你的照片真的非常出色，比很多人都厉害。如果以后再次拍摄，我们一定还会选择你！",
+    review3:"真的太棒了！我非常喜欢这些照片。你是一位非常有才华的摄影师，而且能感受到你对摄影的热爱。这些照片是我收到过最好的圣诞礼物！",
     aboutP1:"我在中国出生长大，一直喜欢美的、有设计感的东西。初中就有了第一台相机；我自己也很喜欢被拍，所以知道怎么带你摆得自然。",
     aboutP2:"在 TikTok 工作三年后，2024年我来到西班牙，重新捡起了热爱的摄影。",
     aboutP3:"格拉纳达在我眼里很浪漫。我们不必守着某一个观景台，而是走一条路线：从市中心的大教堂一带，漫步到阿尔拜辛的小巷，从小众转角到热门观景台都可以。你们尽情看风景，我随时抓拍。",
