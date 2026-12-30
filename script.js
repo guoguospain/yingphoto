@@ -100,3 +100,8 @@ const track = document.querySelector('.track');
 for (const [selector, dir] of [['.prev', -1], ['.next', 1]]) {
   document.querySelector(selector).addEventListener('click', () => track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: 'smooth' }));
 }
+
+// keep the menu below the hero links, then let it rise to the top as they scroll away
+const liftMenu = () => document.documentElement.style.setProperty('--scrolled', `${window.scrollY}px`);
+window.addEventListener('scroll', liftMenu, { passive: true });
+liftMenu();

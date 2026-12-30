@@ -218,3 +218,14 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
   .quick{gap:4px}
   .quick a{font-size:11px;text-underline-offset:3px}
 }
+
+/* contact + Instagram on the hero; scrolls away with it */
+.corner{position:absolute;top:16px;right:16px;z-index:21;display:flex;gap:18px;padding:9px 16px;background:rgba(255,255,255,.9)}
+.corner a{font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:#444;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+.corner a:hover{color:#999}
+.masthead{top:max(16px,calc(66px - var(--scrolled,0px)))}
+@media(max-width:899px){
+  .corner{top:8px;right:8px;gap:10px;padding:5px 8px}
+  .corner a{font-size:11px}
+  .masthead{top:max(8px,calc(42px - var(--scrolled,0px)))}
+}
