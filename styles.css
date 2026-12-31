@@ -264,3 +264,15 @@ a.ig:hover{opacity:.6}
   body .masthead .language{margin:0 0 0 6px;color:#fff;background:#1c1c1c;text-shadow:none;filter:none;font-size:12px}
 }
 @media(max-width:340px){body .masthead{padding:0 6px}body .masthead .quick a{font-size:12px}body .masthead .language{margin-left:2px}}
+
+/* same spacing as gallery → reviews: 152px desktop, 104px on phones */
+body section.sessions{padding-top:136px;padding-bottom:16px}
+body section.touch{padding-top:136px}
+#sessions{scroll-margin-top:-96px}
+#contact{scroll-margin-top:-112px}
+@media(max-width:850px){
+  body section.sessions{padding-top:88px;padding-bottom:12px}
+  body section.touch{padding-top:92px}
+  #sessions{scroll-margin-top:-64px}
+  #contact{scroll-margin-top:-68px}
+}
