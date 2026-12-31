@@ -235,3 +235,8 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 .corner a,.quick a,.masthead .language{color:#1c1c1c;text-shadow:0 0 6px rgba(255,255,255,.95),0 0 2px rgba(255,255,255,.9)}
 .corner a:hover,.quick a:hover{color:#777}
 .masthead .language{filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 2px #fff)}
+
+/* tighter gap between prices and Get in Touch */
+body section.sessions{padding-bottom:32px}
+body section.touch{padding-top:32px}
+@media(max-width:850px){body section.sessions{padding-bottom:24px}body section.touch{padding-top:24px}}
