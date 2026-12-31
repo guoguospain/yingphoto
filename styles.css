@@ -276,3 +276,7 @@ body section.touch{padding-top:136px}
   #sessions{scroll-margin-top:-64px}
   #contact{scroll-margin-top:-68px}
 }
+
+/* Get in Touch photos: original proportions, never stretched or cropped */
+body section.touch{align-items:start}
+.touch .pair img,.touch .pair img+img{flex:none;width:100%;height:auto;min-height:0;aspect-ratio:auto;object-fit:contain}
