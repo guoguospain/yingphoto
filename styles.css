@@ -240,3 +240,11 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 body section.sessions{padding-bottom:32px}
 body section.touch{padding-top:32px}
 @media(max-width:850px){body section.sessions{padding-bottom:24px}body section.touch{padding-top:24px}}
+
+/* even tighter: reviews → prices → Get in Touch */
+body section.reviews{padding-bottom:16px}
+body section.sessions{padding-top:32px;padding-bottom:16px}
+body section.touch{padding-top:16px}
+.session-includes{margin-top:0;border-top:0}
+@media(max-width:850px){body section.sessions{padding-top:24px;padding-bottom:12px}body section.touch{padding-top:12px}}
+.reviews figure:last-of-type{margin-bottom:0;padding-bottom:0}
