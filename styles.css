@@ -229,3 +229,9 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
   .corner a{font-size:11px}
   .masthead{top:max(8px,calc(42px - var(--scrolled,0px)))}
 }
+
+/* no white boxes behind the corner links and menu */
+.corner,.masthead,.masthead .language{background:transparent}
+.corner a,.quick a,.masthead .language{color:#1c1c1c;text-shadow:0 0 6px rgba(255,255,255,.95),0 0 2px rgba(255,255,255,.9)}
+.corner a:hover,.quick a:hover{color:#777}
+.masthead .language{filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 2px #fff)}
