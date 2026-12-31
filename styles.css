@@ -248,3 +248,19 @@ body section.touch{padding-top:16px}
 .session-includes{margin-top:0;border-top:0}
 @media(max-width:850px){body section.sessions{padding-top:24px;padding-bottom:12px}body section.touch{padding-top:12px}}
 .reviews figure:last-of-type{margin-bottom:0;padding-bottom:0}
+
+/* Instagram icon instead of the word */
+a.ig{display:inline-flex;align-items:center;text-decoration:none}
+a.ig img{width:20px;height:20px;margin:0;filter:drop-shadow(0 0 4px #fff)}
+a.ig:hover{opacity:.6}
+
+/* phones and tablets: a solid, easy-to-read menu bar under the hero, stuck to the top while scrolling */
+@media(max-width:899px){
+  html{scroll-padding-top:52px}
+  .corner{align-items:center}
+  body .masthead{position:sticky;top:0;right:auto;width:100%;box-sizing:border-box;flex-direction:row;align-items:center;justify-content:space-between;gap:6px;padding:0 10px;background:#1c1c1c;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+  body .masthead .quick{flex:1;flex-direction:row;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:4px;width:auto}
+  body .masthead .quick a{font-size:13px;font-weight:700;letter-spacing:0;text-transform:none;text-decoration:none;color:#fff;text-shadow:none;padding:15px 2px}
+  body .masthead .language{margin:0 0 0 6px;color:#fff;background:#1c1c1c;text-shadow:none;filter:none;font-size:12px}
+}
+@media(max-width:340px){body .masthead{padding:0 6px}body .masthead .quick a{font-size:12px}body .masthead .language{margin-left:2px}}
